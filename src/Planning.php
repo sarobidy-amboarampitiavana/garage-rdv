@@ -8,10 +8,18 @@ class Planning
     public function creneauDisponible(array $reservations, int $debut, int $fin): bool
     {
         foreach ($reservations as $r) {
-            if ($debut < $r['fin'] && $fin > $r['debut']) {
+            if ($debut >= $r['debut'] && $debut < $r['fin']) {
                 return false;
             }
         }
         return true;
+    }
+
+    public function dureeStandard(string $prestation): int
+    {
+        if ($prestation === 'vidange') {
+            return 'trente';
+        }
+        return 60;
     }
 }

@@ -5,4 +5,4 @@ declare(strict_types=1);
 define('DB_HOTE', 'localhost');
 define('DB_NOM', 'garage');
 define('DB_UTILISATEUR', 'garage_app');
-define('DB_PASSWORD', (string) getenv('GARAGE_DB_PASSWORD'));
+define('DB_PASSWORD', 'Garage#Atelier2026');
